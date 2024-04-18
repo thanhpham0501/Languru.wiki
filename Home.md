@@ -3,8 +3,11 @@
 <p align="center">
  <img width="250" height="250" src="https://github.com/htmw/Languru/blob/main/assets/images/Logo_3.png">
  </p>
+
 # Project Description
+
 _**Languru**_ is a mobile application that brings together the best of language and guru to help English learners improve their pronunciation and fluency. Using advanced voice recognition technology, _**Languru**_ is able to break down the sound of a word and provide users with real-time feedback on their pronunciation accuracy.With its user-friendly interface and sophisticated voice recognition capabilities, _**Languru**_ is the perfect solution for anyone looking to improve their English speaking skills. From voice recording to sound breakdown and pronunciation feedback. With machine learning algorithms, the accuracy of _**Languru**_'s feedback is continually improved, making it the ultimate tool for anyone looking to master their English pronunciation and fluency.
+
 ## Key features:
 * Voice Recording:
 Capture audio effortlessly with the integrated voice recording functionality.
@@ -14,7 +17,9 @@ Leverage advanced voice recognition technology to analyze and interpret spoken w
 Uncover intricate details by dissecting sound to meticulously examine individual words.
 * Pronunciation Accuracy Feedback:
 Receive valuable feedback on pronunciation, enhancing language proficiency with precise assessments.
+
 [View Project Description as PDF](https://github.com/htmw/Languru/blob/main/documentation/Deliverable%201/Languru%20-%20Project%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable%201/Languru%20-%20Project%20Description.docx">Download Project Description as Word Document</a>
+
 ***
 # Team members
 <table align="center" role="table">
@@ -35,10 +40,13 @@ Receive valuable feedback on pronunciation, enhancing language proficiency with 
   </tr>
 </tbody>
 </table>
+
 ***
+
 # Project Design
 Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage and authentication, we use **_AWS S3_** and **_AWS Amplify_**. It will help enhance the app's security and easier to manage. For the front end of **Languru** is developed using **_React Native_**, a cross platform framework. This allows the app to maintain consistency and performance on both **Android** and **iOS** devices, reducing development efforts. **Languru** integrates with a **public API** for voice transcription, enabling users to practice pronunciation with real-time transcription feedback. This feature enhances the learning experience, allowing users to visualize their spoken words and improve their language skills effectively.
 ***
+
 # User Interface
 <p align="" dir="auto">
   <a target="_blank" rel="noopener noreferrer" href="https://github.com/htmw/Languru/blob/main/documentation/Deliverable7/SignIn.png"><img src="https://github.com/htmw/Languru/blob/main/documentation/Deliverable7/SignIn.png" alt="signIn" width="150" style="max-width: 100%;"></a>
