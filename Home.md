@@ -61,11 +61,16 @@ Our **Languru** app was built entirely in **_Javascript_**, For Cloud storage an
  
 ***
 # Languages and Tools
+
 ### Coding languges
+
 <a href="https://www.javascript.com/" rel="nofollow"><img src="https://github.com/BrewingTechnologies/QuickLearning/raw/main/Languages%20and%20Tools/javascript.jpg" height="100" width="100"></a><br>JavaScript<br>
+
 ### Databases
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="100" height="100">
+
 ### Tools
+
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="100" height="100"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original-wordmark.svg" width="100" height="100">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain-wordmark.svg" width="100" height="100"> 
